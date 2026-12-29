@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exhibitions — GalleryNine</title>
+<meta name="description" content="Current, upcoming and past exhibitions at GalleryNine, Gulshan — with timed-entry ticket booking.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b2924'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' fill='%23c9a45c' text-anchor='middle'%3E9%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+<span>House 9, Road 12, Gulshan-1, Dhaka 1212</span>
+<span class="hide-s">Sat–Thu 10 AM–8 PM · Fri 3–8 PM</span>
+<span><a href="tel:+880258814409">+880 2-5881-4409</a> · <a href="mailto:hello@gallerynine.com.bd">hello@gallerynine.com.bd</a></span>
+</div></div>
+<header class="site"><div class="nav">
+<a class="logo" href="index.html">Gallery<b>Nine</b><small>Gulshan · Dhaka</small></a>
+<nav class="main" id="main-nav">
+<a href="index.html">Home</a><a href="artworks.html">Artworks</a><a href="exhibitions.html">Exhibitions</a><a href="artists.html">Artists</a><a href="membership.html">Membership</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav>
+<div class="nav-actions">
+<button class="icon-btn" data-theme-toggle title="Toggle evening lighting" aria-label="Toggle theme">☾</button>
+<a class="icon-btn" href="cart.html" title="Your cart" aria-label="Cart">🛒<span class="cart-count" style="display:none">0</span></a>
+<a class="btn small ghost" href="login.html" data-auth-link>Sign in</a>
+<button class="icon-btn hamburger" aria-label="Menu">☰</button>
+</div></div></header>
+
+<section class="wrap page-head"><span class="eyebrow">Programme</span>
+<h1>Exhibitions</h1>
+<p>Six exhibitions a year across the Main Hall, Sculpture Court and Paper Room. Book a timed entry, pay at the desk, and take the rooms at your own pace.</p></section>
+<section class="wrap" style="padding-bottom:30px">
+<div class="tabs">
+<button class="tab on" data-ex-tab="Current">Now showing</button>
+<button class="tab" data-ex-tab="Upcoming">Coming next</button>
+<button class="tab" data-ex-tab="Past">Archive</button>
+<button class="tab" data-ex-tab="All">All exhibitions</button>
+</div>
+<div class="grid cols3" id="exhibitions-grid"></div>
+</section>
+<section class="wrap" style="padding-bottom:80px">
+<div class="split">
+<div class="form-card"><h2 class="serif" style="font-size:1.6rem;margin-bottom:6px">Book a visit slot</h2>
+<p class="hint" style="margin-bottom:20px">Choose an exhibition and a time — we hold your slot for 30 minutes past the hour. Members and children under 12 enter free.</p>
+<form id="visit-form" novalidate>
+<div class="field"><label for="v-exhibition">Exhibition</label><select id="v-exhibition">
+<option value="e1">Nine Rivers: New Painting from Bangladesh</option>
+<option value="e2">Clay &amp; Bronze: Dev Barua</option>
+<option value="e3">Night City: Photography After Midnight</option>
+<option value="e4">Paper Gardens: Watercolour &amp; Print</option></select></div>
+<div class="grid cols2" style="gap:0 16px">
+<div class="field"><label for="v-date">Date</label><input id="v-date" type="date"><p class="err">Choose a date from today onwards.</p></div>
+<div class="field"><label for="v-slot">Entry slot</label><select id="v-slot">
+<option>10:30 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>3:30 PM</option><option>5:00 PM</option><option>6:30 PM</option></select></div>
+</div>
+<div class="field"><label for="v-guests">Guests</label><select id="v-guests">
+<option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option>
+<option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="10">10 guests (group)</option></select></div>
+<button class="btn brass block" type="submit">Continue to tickets</button>
+</form></div>
+<img class="tall" src="images/gallery-corridor.jpg" alt="Paintings along the GalleryNine corridor">
+</div></section>
+<footer class="site">
+<div class="foot-grid">
+<div><h4>GalleryNine</h4><p>A house for Bangladeshi painting, sculpture, photography and print — nine rooms of quiet light in the middle of Gulshan, open to collectors and the simply curious alike.</p>
+<p style="margin-top:14px">House 9, Road 12, Gulshan-1<br>Dhaka 1212, Bangladesh</p></div>
+<div><h4>Visit</h4>
+<a href="exhibitions.html">Current exhibitions</a><a href="exhibitions.html?tab=Upcoming">Coming exhibitions</a>
+<a href="exhibitions.html?tab=Past">Exhibition archive</a><a href="membership.html">Membership</a><a href="faq.html">Visitor questions</a></div>
+<div><h4>Collect</h4>
+<a href="artworks.html">All artworks</a><a href="artworks.html?medium=Oil">Oil paintings</a>
+<a href="artworks.html?medium=Photography">Photography</a><a href="artworks.html?medium=Sculpture">Sculpture</a>
+<a href="artists.html">Our artists</a><a href="cart.html">Your cart</a></div>
+<div><h4>Gallery hours</h4>
+<table class="hours">
+<tr><td>Saturday – Thursday</td><td>10 AM – 8 PM</td></tr>
+<tr><td>Friday</td><td>3 PM – 8 PM</td></tr>
+<tr><td>Guided walk</td><td>Sat 4 PM</td></tr>
+</table>
+<p style="margin-top:14px"><a href="tel:+880258814409" style="display:inline">+880 2-5881-4409</a><br>
+<a href="mailto:hello@gallerynine.com.bd" style="display:inline">hello@gallerynine.com.bd</a></p></div>
+</div>
+<div class="foot-bottom">© 2026 GalleryNine, Dhaka. All artworks are shown with the artists' permission. Prices include framing and a signed certificate of authenticity.</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
